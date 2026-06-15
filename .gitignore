@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.venv/
+
+# Models
+*.pt
+*.pth
+!models/anomaly_model.pt
+!models/action_model.pt
+
+# Dataset
+data/
+datasets/
+features/
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
